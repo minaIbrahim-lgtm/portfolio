@@ -1,0 +1,154 @@
+/* الخطوط والألوان */
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* الهيدر */
+header {
+    background-color: #ff6600;
+    color: white;
+    padding: 15px 50px;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* البطل (Hero) */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #ffe6cc;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.hero-buttons .btn {
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.primary-btn {
+    background-color: #ff6600;
+    color: white;
+}
+
+.secondary-btn {
+    background-color: white;
+    color: #ff6600;
+    border: 2px solid #ff6600;
+}
+
+/* الأقسام */
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+    background-color: white;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+/* المهارات */
+.skills-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    text-align: center;
+}
+
+.skill img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+/* البورتفوليو */
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.project-card {
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.project-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ff6600;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* زر التواصل واتساب */
+.contact-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #25D366; /* لون واتساب الأخضر */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background-color: #1ebe57; /* أخضر أغمق عند المرور */
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+}
